@@ -1,0 +1,180 @@
+2026-01-06T23:42:38+00:00 DEBUG #7631 - [New Request] GET /webproyecto/wp-admin/admin.php
+2026-01-06T23:42:38+00:00 DEBUG #7631 - GET https://api.woocommerce.com/integrations/ppc/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2026-01-06T23:42:38+00:00 WARNING #7631 - [Error] Not Found CONTEXT: {"args":{"method":"GET","headers":{"Authorization":"Bearer token","Content-Type":"application/json"}},"response":{"headers":{},"body":"{"statusCode":404,"error":"Not Found","message":"Not Found"}","response":{"code":404,"message":"Not Found"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2026-01-06T23:42:50+00:00 DEBUG #4606 - [New Request] GET /webproyecto/wp-json/wc/v3/wc_paypal/webhooks
+2026-01-06T23:42:50+00:00 DEBUG #4606 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2026-01-06T23:43:11+00:00 DEBUG #1741 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/login_link
+2026-01-06T23:43:11+00:00 INFO #1741 - Generating onboarding URL for: production-express_checkout-
+2026-01-06T23:43:12+00:00 DEBUG #1741 - POST https://api.woocommerce.com/integrations/ppc/v2/customer/partner-referrals
+Request Body: {"partner_config_override":{"return_url":"http:\/\/localhost\/webproyecto\/wp-admin\/admin.php?page=wc-settings&tab=checkout&section=ppcp-gateway&ppcpToken=eyJrIjoicHJvZHVjdGlvbi1leHByZXNzX2NoZWNrb3V0LSIsInUiOjEsImgiOiIxYzg2ODYyODAyNWY5M2U2NzA0NGJhOTU5ZmY5MjJkOCJ9","return_url_description":"Volver a tu tienda.","show_add_credit_card":false},"products":["EXPRESS_CHECKOUT"],"legal_consents":[{"type":"SHARE_DATA_CONSENT","granted":true}],"operations":[{"operation":"API_INTEGRATION","api_integration_preference":{"rest_api_integration":{"integration_method":"PAYPAL","integration_type":"FIRST_PARTY","first_party_details":{"features":["PAYMENT","REFUND","ADVANCED_TRANSACTIONS_SEARCH","TRACKING_SHIPMENT_READWRITE","BILLING_AGREEMENT"],"seller_nonce":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}}}}]}
+Response Debug ID: e22a0e2dc718a
+Response: Array
+(
+    [code] => 201
+    [message] => Created
+)
+
+
+2026-01-06T23:43:40+00:00 DEBUG #5360 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/login_link
+2026-01-06T23:43:40+00:00 INFO #5360 - Generating onboarding URL for: sandbox-express_checkout-
+2026-01-06T23:43:42+00:00 DEBUG #5360 - POST https://api.woocommerce.com/integrations/ppcsandbox/v2/customer/partner-referrals
+Request Body: {"partner_config_override":{"return_url":"http:\/\/localhost\/webproyecto\/wp-admin\/admin.php?page=wc-settings&tab=checkout&section=ppcp-gateway&ppcpToken=eyJrIjoic2FuZGJveC1leHByZXNzX2NoZWNrb3V0LSIsInUiOjEsImgiOiJjNTE3NWMyNGJiNWZiZTI3YmU3YmVmMDE3MmQ3ZWE1MyJ9","return_url_description":"Volver a tu tienda.","show_add_credit_card":false},"products":["EXPRESS_CHECKOUT"],"legal_consents":[{"type":"SHARE_DATA_CONSENT","granted":true}],"operations":[{"operation":"API_INTEGRATION","api_integration_preference":{"rest_api_integration":{"integration_method":"PAYPAL","integration_type":"FIRST_PARTY","first_party_details":{"features":["PAYMENT","REFUND","ADVANCED_TRANSACTIONS_SEARCH","TRACKING_SHIPMENT_READWRITE","BILLING_AGREEMENT"],"seller_nonce":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}}}}]}
+Response Debug ID: cc0505b90f957
+Response: Array
+(
+    [code] => 201
+    [message] => Created
+)
+
+
+2026-01-06T23:43:47+00:00 DEBUG #6378 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/login_link
+2026-01-06T23:43:47+00:00 DEBUG #7984 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/login_link
+2026-01-06T23:43:47+00:00 DEBUG #6378 - Loaded onboarding URL from cache: sandbox-express_checkout-
+2026-01-06T23:43:47+00:00 DEBUG #7984 - Loaded onboarding URL from cache: sandbox-express_checkout-
+2026-01-06T23:43:47+00:00 INFO #6378 - Using cached onboarding URL for: sandbox-express_checkout-
+2026-01-06T23:43:47+00:00 INFO #7984 - Using cached onboarding URL for: sandbox-express_checkout-
+2026-01-06T23:45:23+00:00 DEBUG #7931 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/login_link
+2026-01-06T23:45:23+00:00 DEBUG #7931 - Loaded onboarding URL from cache: sandbox-express_checkout-
+2026-01-06T23:45:23+00:00 INFO #7931 - Using cached onboarding URL for: sandbox-express_checkout-
+2026-01-06T23:45:31+00:00 DEBUG #7555 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/login_link
+2026-01-06T23:45:31+00:00 DEBUG #7555 - Loaded onboarding URL from cache: sandbox-express_checkout-
+2026-01-06T23:45:31+00:00 INFO #7555 - Using cached onboarding URL for: sandbox-express_checkout-
+2026-01-06T23:46:08+00:00 DEBUG #6513 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/login_link
+2026-01-06T23:46:08+00:00 DEBUG #6513 - Loaded onboarding URL from cache: sandbox-express_checkout-
+2026-01-06T23:46:08+00:00 INFO #6513 - Using cached onboarding URL for: sandbox-express_checkout-
+2026-01-06T23:46:16+00:00 DEBUG #6148 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/login_link
+2026-01-06T23:46:16+00:00 DEBUG #6148 - Loaded onboarding URL from cache: sandbox-express_checkout-
+2026-01-06T23:46:16+00:00 INFO #6148 - Using cached onboarding URL for: sandbox-express_checkout-
+2026-01-06T23:46:43+00:00 DEBUG #9025 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/login_link
+2026-01-06T23:46:43+00:00 DEBUG #9025 - Loaded onboarding URL from cache: sandbox-express_checkout-
+2026-01-06T23:46:43+00:00 INFO #9025 - Using cached onboarding URL for: sandbox-express_checkout-
+2026-01-06T23:46:50+00:00 DEBUG #2949 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/login_link
+2026-01-06T23:46:50+00:00 DEBUG #2949 - Loaded onboarding URL from cache: sandbox-express_checkout-
+2026-01-06T23:46:50+00:00 INFO #2949 - Using cached onboarding URL for: sandbox-express_checkout-
+2026-01-06T23:47:14+00:00 DEBUG #3853 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/authenticate/direct
+2026-01-06T23:47:14+00:00 INFO #3853 - Attempting manual connection to PayPal... CONTEXT: {"sandbox":true,"client_id":"AV0zqTjL1AOdSSqj_HnT_C86h8WS_ppQIK4_2d2IK9-j2VWy7Ar_qi25xM6PZduhlgkHxx0bSR8Cc_Ub"}
+2026-01-06T23:47:15+00:00 DEBUG #3853 - POST https://api-m.sandbox.paypal.com/v1/oauth2/token?grant_type=client_credentials
+Response Debug ID: f931819ab2e8c
+Response: Array
+(
+    [code] => 401
+    [message] => Unauthorized
+)
+
+Response Body: {"error":"invalid_client","error_description":"Client Authentication failed"}
+
+2026-01-06T23:47:15+00:00 WARNING #3853 - No se pudo crear en token. CONTEXT: {"args":{"method":"POST","headers":{"Authorization":"Basic QVYwenFUakwxQU9kU1Nxal9IblRfQzg2aDhXU19wcFFJSzRfMmQySUs5LWoyVld5N0FyX3FpMjV4TTZQWmR1aGxna0h4eDBiU1I4Q2NfVWI6QVYwenFUakwxQU9kU1Nxal9IblRfQzg2aDhXU19wcFFJSzRfMmQySUs5LWoyVld5N0FyX3FpMjV4TTZQWmR1aGxna0h4eDBiU1I4Q2NfVWI="}},"response":{"headers":{},"body":"{"error":"invalid_client","error_description":"Client Authentication failed"}","response":{"code":401,"message":"Unauthorized"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2026-01-06T23:47:48+00:00 DEBUG #1844 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/authenticate/direct
+2026-01-06T23:47:48+00:00 INFO #1844 - Attempting manual connection to PayPal... CONTEXT: {"sandbox":true,"client_id":"AV0zqTjL1AOdSSqj_HnT_C86h8WS_ppQIK4_2d2IK9-j2VWy7Ar_qi25xM6PZduhlgkHxx0bSR8Cc_Ub"}
+2026-01-06T23:47:50+00:00 DEBUG #1844 - POST https://api-m.sandbox.paypal.com/v1/oauth2/token?grant_type=client_credentials
+Response Debug ID: f566105193694
+Response: Array
+(
+    [code] => 401
+    [message] => Unauthorized
+)
+
+Response Body: {"error":"invalid_client","error_description":"Client Authentication failed"}
+
+2026-01-06T23:47:50+00:00 WARNING #1844 - No se pudo crear en token. CONTEXT: {"args":{"method":"POST","headers":{"Authorization":"Basic QVYwenFUakwxQU9kU1Nxal9IblRfQzg2aDhXU19wcFFJSzRfMmQySUs5LWoyVld5N0FyX3FpMjV4TTZQWmR1aGxna0h4eDBiU1I4Q2NfVWI6QVYwenFUakwxQU9kU1Nxal9IblRfQzg2aDhXU19wcFFJSzRfMmQySUs5LWoyVld5N0FyX3FpMjV4TTZQWmR1aGxna0h4eDBiU1I4Q2NfVWI="}},"response":{"headers":{},"body":"{"error":"invalid_client","error_description":"Client Authentication failed"}","response":{"code":401,"message":"Unauthorized"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2026-01-06T23:47:57+00:00 DEBUG #5556 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/login_link
+2026-01-06T23:47:57+00:00 DEBUG #5556 - Loaded onboarding URL from cache: sandbox-express_checkout-
+2026-01-06T23:47:57+00:00 INFO #5556 - Using cached onboarding URL for: sandbox-express_checkout-
+2026-01-06T23:47:57+00:00 DEBUG #4813 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/login_link
+2026-01-06T23:47:57+00:00 DEBUG #4813 - Loaded onboarding URL from cache: sandbox-express_checkout-
+2026-01-06T23:47:57+00:00 INFO #4813 - Using cached onboarding URL for: sandbox-express_checkout-
+2026-01-06T23:48:44+00:00 DEBUG #9437 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/authenticate/oauth
+2026-01-06T23:48:44+00:00 INFO #9437 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAARKajQyF_Co_trWXn1ETNeJFxQoTcd9n3TPyWu0Cxhty0Kj6KQtkQsZWQnz_KYSyzLWFUAltgwiK4x3Y","auth_code":"C21AAL9d1__kQnsvuMljmXWlJI9q-K97gkbqNbMO-RU36__09a97uqUBOQ_G5DGdD49g8fenRr7nu6yoNN_upYCQqypoFWvFA","use_sandbox":true}
+2026-01-06T23:48:44+00:00 DEBUG #5564 - [New Request] POST /webproyecto/wp-json/wc/v3/wc_paypal/authenticate/oauth
+2026-01-06T23:48:44+00:00 INFO #5564 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAARKajQyF_Co_trWXn1ETNeJFxQoTcd9n3TPyWu0Cxhty0Kj6KQtkQsZWQnz_KYSyzLWFUAltgwiK4x3Y","auth_code":"C21AAL9d1__kQnsvuMljmXWlJI9q-K97gkbqNbMO-RU36__09a97uqUBOQ_G5DGdD49g8fenRr7nu6yoNN_upYCQqypoFWvFA","use_sandbox":true}
+2026-01-06T23:49:03+00:00 DEBUG #1713 - [New Request] GET /webproyecto/wp-admin/admin.php
+2026-01-06T23:49:03+00:00 DEBUG #6485 - [New Request] GET /webproyecto/wp-admin/admin.php
+2026-01-06T23:49:03+00:00 DEBUG #1713 - Validating onboarding ppcpToken: ey...E1MyJ9
+2026-01-06T23:49:03+00:00 DEBUG #6485 - Validating onboarding ppcpToken: ey...E1MyJ9
+2026-01-06T23:49:03+00:00 INFO #6485 - Validated onboarding ppcpToken: ey...E1MyJ9
+2026-01-06T23:49:03+00:00 INFO #6485 - Extracting connection data from request...
+2026-01-06T23:49:03+00:00 INFO #6485 - Found OAuth merchant data in request CONTEXT: {"merchant_id":"828XGMRB66CPN","merchant_email":"sb-ruitq48567836@business.example.com","seller_type":"business"}
+2026-01-06T23:49:03+00:00 INFO #1713 - Validated onboarding ppcpToken: ey...E1MyJ9
+2026-01-06T23:49:03+00:00 INFO #1713 - Extracting connection data from request...
+2026-01-06T23:49:03+00:00 INFO #1713 - Found OAuth merchant data in request CONTEXT: {"merchant_id":"828XGMRB66CPN","merchant_email":"sb-ruitq48567836@business.example.com","seller_type":"business"}
+2026-01-06T23:49:03+00:00 INFO #6485 - Attempting OAuth login to PayPal... CONTEXT: {"sandbox":true,"shared_id":"BAARKajQyF_Co_trWXn1ETNeJFxQoTcd9n3TPyWu0Cxhty0Kj6KQtkQsZWQnz_KYSyzLWFUAltgwiK4x3Y"}
+2026-01-06T23:49:04+00:00 INFO #1713 - Attempting OAuth login to PayPal... CONTEXT: {"sandbox":true,"shared_id":"BAARKajQyF_Co_trWXn1ETNeJFxQoTcd9n3TPyWu0Cxhty0Kj6KQtkQsZWQnz_KYSyzLWFUAltgwiK4x3Y"}
+2026-01-06T23:49:05+00:00 DEBUG #6485 - POST https://api-m.sandbox.paypal.com/v1/oauth2/token/
+Response Debug ID: f27122352caa2
+Response: Array
+(
+    [code] => 200
+    [message] => OK
+)
+
+
+2026-01-06T23:49:05+00:00 DEBUG #1713 - POST https://api-m.sandbox.paypal.com/v1/oauth2/token/
+Response Debug ID: f271223f57239
+Response: Array
+(
+    [code] => 401
+    [message] => Unauthorized
+)
+
+Response Body: {"error":"invalid_authz_code","error_description":"Authorization code not found in cache"}
+
+2026-01-06T23:49:05+00:00 WARNING #1713 - No se ha encontrado ningún token. CONTEXT: {"args":{"method":"POST","headers":{"Authorization":"Basic QkFBUkthalF5Rl9Db190cldYbjFFVE5lSkZ4UW9UY2Q5bjNUUHlXdTBDeGh0eTBLajZLUXRrUXNaV1Fuel9LWVN5ekxXRlVBbHRnd2lLNHgzWTo="},"body":{"grant_type":"authorization_code","code":"C21AAL9d1__kQnsvuMljmXWlJI9q-K97gkbqNbMO-RU36__09a97uqUBOQ_G5DGdD49g8fenRr7nu6yoNN_upYCQqypoFWvFA","code_verifier":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}},"response":{"headers":{},"body":"{"error":"invalid_authz_code","error_description":"Authorization code not found in cache"}","response":{"code":401,"message":"Unauthorized"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2026-01-06T23:49:05+00:00 ERROR #1713 - Failed to complete authentication: No se ha encontrado ningún token.
+2026-01-06T23:49:07+00:00 DEBUG #6485 - GET https://api-m.sandbox.paypal.com/v1/customer/partners/MPMFHQTVMBZ6G/merchant-integrations/credentials/
+Response Debug ID: f347361e5aac9
+Response: Array
+(
+    [code] => 200
+    [message] => OK
+)
+
+
+2026-01-06T23:49:07+00:00 INFO #6485 - Updating connection details CONTEXT: {"is_sandbox":true,"client_id":"BAARKajQyF_Co_trWXn1ETNeJFxQoTcd9n3TPyWu0Cxhty0Kj6KQtkQsZWQnz_KYSyzLWFUAltgwiK4x3Y","client_secret":"EKoDL69Z1Kr-3bse_ySY2sjVJBlNDWxBXyEBYDEA1C34P2ZNsP2hh2DN-I3s3EoSSz0FmpWNyxwsL4jE","merchant_id":"828XGMRB66CPN","merchant_email":"sb-ruitq48567836@business.example.com","merchant_country":"","seller_type":"business"}
+2026-01-06T23:49:07+00:00 INFO #6485 - Merchant successfully connected to PayPal
+2026-01-06T23:49:07+00:00 INFO #6485 - Calling internal REST endpoint [http://localhost/webproyecto/wp-json/wc/v3/wc_paypal/common/seller-account]
+2026-01-06T23:49:12+00:00 DEBUG #6485 - Finished internal REST call [http://localhost/webproyecto/wp-json/wc/v3/wc_paypal/common/seller-account]
+2026-01-06T23:49:12+00:00 ERROR #6485 - Internal REST error CONTEXT: {"response":{"errors":{"http_request_failed":["cURL error 28: Operation timed out after 5045 milliseconds with 0 bytes received"]},"error_data":[]}}
+2026-01-06T23:49:12+00:00 WARNING #6485 - Failed to enrich merchant details: Internal REST error CONTEXT: {"reason":"Internal REST error","details":null}
+2026-01-06T23:49:12+00:00 INFO #6485 - Flushing API caches...
+2026-01-06T23:49:13+00:00 INFO #6485 - Merchant connected, complete onboarding and set defaults.
+2026-01-06T23:49:15+00:00 DEBUG #6485 - Webhook lock acquired for 'register'.
+2026-01-06T23:49:15+00:00 DEBUG #6485 - Webhook operation 'register' started.
+2026-01-06T23:49:16+00:00 DEBUG #6485 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2026-01-06T23:49:16+00:00 ERROR #6485 - Failed to delete webhooks: [Error] Not Found
+2026-01-06T23:49:16+00:00 INFO #6485 - Webhooks deleted.
+2026-01-06T23:49:18+00:00 DEBUG #6485 - POST https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Request Body: {"url":"https:\/\/localhost\/webproyecto\/wp-json\/paypal\/v1\/incoming","event_types":[{"name":"CHECKOUT.ORDER.APPROVED"},{"name":"CHECKOUT.ORDER.COMPLETED"},{"name":"CHECKOUT.PAYMENT-APPROVAL.REVERSED"},{"name":"PAYMENT.CAPTURE.REFUNDED"},{"name":"PAYMENT.AUTHORIZATION.VOIDED"},{"name":"PAYMENT.CAPTURE.REVERSED"},{"name":"PAYMENT.ORDER.CANCELLED"},{"name":"PAYMENT.CAPTURE.DENIED"},{"name":"PAYMENT.CAPTURE.COMPLETED"},{"name":"VAULT.PAYMENT-TOKEN.CREATED"},{"name":"VAULT.PAYMENT-TOKEN.DELETED"},{"name":"PAYMENT.CAPTURE.PENDING"},{"name":"PAYMENT.SALE.COMPLETED"},{"name":"PAYMENT.SALE.REFUNDED"},{"name":"BILLING.SUBSCRIPTION.CANCELLED"},{"name":"BILLING.PLAN.PRICING-CHANGE.ACTIVATED"},{"name":"CATALOG.PRODUCT.UPDATED"},{"name":"BILLING.PLAN.UPDATED"}]}
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2026-01-06T23:49:18+00:00 ERROR #6485 - Failed to subscribe webhooks: [Error] Not Found
+2026-01-06T23:49:18+00:00 DEBUG #6485 - Webhook lock released for 'register'.
